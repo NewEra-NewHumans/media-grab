@@ -1,0 +1,14 @@
+# Local credentials and signing files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.crx
+node_modules/
+.DS_Store
+*.log
